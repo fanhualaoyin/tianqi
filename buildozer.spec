@@ -23,7 +23,7 @@ name = 天气预报 App
 # [android]
 # Android 目标 API 版本
 android.api = 33
-android.sdk_build_tools = 33.0.1
+android.sdk_build_tools = 30.0.3
 # Android 最小 SDK 版本
 minsdk = 21
 # Android 开发工具包（NDK）版本
