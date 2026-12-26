@@ -33,9 +33,6 @@ jobs:
 
       - name: Run Kivy Builder
         run: |
-          # 设置项目根目录为当前工作目录
-          cd /
-          buildozer android -n Weather -p org.example.weather --debug --no-splash
-          # 构建完成后，将 APK 上传到 GitHub Actions 仓库
-          # 构建完成后，将 APK 上传到 GitHub Actions 仓库
-          # 构建完成后，将 APK 上传到 GitHub Actions 仓库
+          ls -a
+          buildozer -v android debug
+
