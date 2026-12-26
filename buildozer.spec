@@ -22,11 +22,12 @@ name = 天气预报 App
 
 # [android]
 # Android 目标 API 版本
-api = 28
+android.api = 33
+android.sdk_build_tools = 33.0.1
 # Android 最小 SDK 版本
 minsdk = 21
 # Android 开发工具包（NDK）版本
-ndk = 25b
+android.ndk = 25b
 # 启用自动签名
 auto_sign = True
 # 签名证书路径（如果自动签名失败，需要手动指定）
