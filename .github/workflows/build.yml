@@ -33,7 +33,6 @@ jobs:
 
       - name: Run Kivy Builder
         run: |
-          buildozer android clean
           ls -a
           buildozer -v android debug
 
