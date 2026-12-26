@@ -19,8 +19,7 @@ requirements = python3,kivy
 # icon.name = app.png
 # 应用名称（用于 Android 应用商店）
 name = 天气预报 App
-
-# [android]
+ [android]
 # Android 目标 API 版本
 android.api = 33
 android.sdk_build_tools = 30.0.3
