@@ -38,5 +38,5 @@ jobs:
 
       - name: Run Kivy Builder
         run: |
-          rm -rf ~/.buildozer
+          rm -rf ~/.buildozer/android/platform
           buildozer -v android debug
