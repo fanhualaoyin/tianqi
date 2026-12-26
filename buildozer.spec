@@ -16,7 +16,7 @@ version = 1.0.0
 # 应用要求
 requirements = python3,kivy
 # 应用图标（可选）
-icon.name = app.png
+# icon.name = app.png
 # 应用名称（用于 Android 应用商店）
 name = 天气预报 App
 
@@ -26,7 +26,7 @@ api = 28
 # Android 最小 SDK 版本
 minsdk = 21
 # Android 开发工具包（NDK）版本
-ndk = 21
+ndk = 25b
 # 启用自动签名
 auto_sign = True
 # 签名证书路径（如果自动签名失败，需要手动指定）
