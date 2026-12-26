@@ -33,7 +33,11 @@ jobs:
 
       - name: Run Kivy Builder
         run: |
-          export APP_ANDROID_API=33
-          export APP_ANDROID_SDK_BUILD_TOOLS=33.0.1
-          ls -a
+          # 1. 强制创建正确的 SDK 目录结构
+          mkdir -p ~/.buildozer/android/platform/android-sdk/build-tools/33.0.1
+
+          # 2. 使用 sdkmanager 手动下载并安装正确的 build-tools 和 platform
+          yes | sdkmanager --sdk_root=$HOME/.buildozer/android/platform/android-sdk "build-tools;33.0.1" "platforms;android-33"
+
+          # 3. 执行打包（此时 Buildozer 会发现本地已有正确版本，从而跳过自动下载）
           buildozer -v android debug
