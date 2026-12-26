@@ -2,7 +2,7 @@
 #
 # This file is used to generate a build configuration for a Kivy app.
 #
-# [app]
+[app]
 # 应用名称
 title = 天气预报 App
 # 应用包名（用于 Android）
