@@ -23,7 +23,7 @@ jobs:
       - name: Install Kivy Builder and dependencies
         run: |
           python -m pip install --upgrade pip
-          python -m pip install kivy-builder
+          python -m pip install buildozer
           python -m pip install kivy python3
           # 安装一些常用的构建依赖
           python -m pip install python-dateutil
@@ -32,7 +32,7 @@ jobs:
         run: |
           # 设置项目根目录为当前工作目录
           cd /
-          kivy-builder android -n Weather -p org.example.weather --debug --no-splash
+          buildozer android -n Weather -p org.example.weather --debug --no-splash
           # 构建完成后，将 APK 上传到 GitHub Actions 仓库
           # 构建完成后，将 APK 上传到 GitHub Actions 仓库
           # 构建完成后，将 APK 上传到 GitHub Actions 仓库
