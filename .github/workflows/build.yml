@@ -41,6 +41,4 @@ jobs:
 
       - name: Run Kivy Builder
         run: |
-          rm -rf ~/.buildozer/android/platform
-          yes | sdkmanager "build-tools;30.0.3"
           buildozer -v android debug
