@@ -19,7 +19,8 @@ jobs:
         with:
           python-version: '3.11'
           cache: 'pip'
-
+      - name: Setup Android SDK
+        uses: android-actions/setup-android@v3
       - name: Install Kivy Builder and dependencies
         run: |
           sudo apt-get update 
@@ -33,6 +34,4 @@ jobs:
 
       - name: Run Kivy Builder
         run: |
-          mkdir -p ~/.buildozer/android/platform/android-sdk/build-tools/33.0.1
-          yes | sdkmanager --sdk_root=$HOME/.buildozer/android/platform/android-sdk "build-tools;33.0.1" "platforms;android-33"
-          buildozer -v android debug
+        buildozer -v android debug
