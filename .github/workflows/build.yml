@@ -33,8 +33,7 @@ jobs:
 
       - name: Run Kivy Builder
         run: |
-          sed -i 's/android.api = .*/android.api = 33/' buildozer.spec
-          sed -i 's/android.sdk_build_tools = .*/android.sdk_build_tools = 33.0.1/' buildozer.spec
+          export APP_ANDROID_API=33
+          export APP_ANDROID_SDK_BUILD_TOOLS=33.0.1
           ls -a
           buildozer -v android debug
-
